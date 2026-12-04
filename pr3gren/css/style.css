@@ -1,0 +1,392 @@
+
+/* Основні налаштування */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    color: #333;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+    line-height: 1.6;
+}
+
+/* Шапка сайту */
+
+header {
+    background-color: #333;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+.brand {
+    font-size: 32px;
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+/* Навігаційне меню */
+
+nav ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: nowrap;
+}
+
+nav li {
+    margin: 10px;
+    white-space: nowrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+/* Основний вміст */
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 20px;
+    margin: 20px 0;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px #00000015;
+}
+
+/* Заголовки */
+
+h1, h2, h3 {
+    color: #0654b3;
+}
+
+h1 {
+    font-size: 32px;
+}
+
+h2 {
+    font-size: 26px;
+    border-bottom: 2px solid #0654b3;
+    padding-bottom: 10px;
+}
+
+/* Головна сторінка */
+
+#home {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+#home p {
+    line-height: 1.6;
+}
+
+/* Цікаві факти */
+
+#trivia article {
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #f4f4f4;
+    border-radius: 8px;
+    transition: background-color 0.3s;
+}
+
+#trivia article:hover {
+    background-color: #e6efff;
+}
+
+#trivia img {
+    width: 150px;
+    height: 150px;
+    flex-shrink: 0;
+    object-fit: cover;
+    margin-right: 20px;
+    border-radius: 5px;
+}
+
+/* Категорії */
+
+#categories ul {
+    list-style: none;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+#categories a {
+    display: block;
+    color: #0654b3;
+    text-decoration: none;
+    background-color: #e8f0ff;
+    padding: 10px 25px;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+#categories a:hover {
+    background-color: #0654b3;
+    color: white;
+}
+
+/* Таблиця результатів */
+
+.table-wrap {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+caption {
+    margin-bottom: 10px;
+}
+
+th, td {
+    padding: 8px;
+    border: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background-color: #333;
+    color: white;
+}
+
+tbody tr:nth-child(even) {
+    background-color: #f4f4f4;
+}
+
+tbody tr:hover {
+    background-color: #e6efff;
+}
+
+/* Розділ підписки */
+
+#subscribe {
+    text-align: center;
+}
+
+/* Оформлення кнопок */
+
+button {
+    background-color: #0654b3;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    padding: 12px 25px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+button:hover {
+    background-color: #043a80;
+}
+
+/* Анімація пульсації */
+
+.pulse {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Контактна форма */
+
+#contact form {
+    display: flex;
+    flex-direction: column;
+}
+
+label {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+}
+
+textarea {
+    resize: vertical;
+}
+
+input:focus,
+textarea:focus {
+    outline: 2px solid #0654b3;
+}
+
+#contact button {
+    margin-top: 20px;
+}
+
+#form-status,
+#subscribe-status {
+    color: #0654b3;
+    font-weight: bold;
+}
+
+/* Підвал сайту */
+
+footer {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Доступність сайту */
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.skip:focus {
+    position: fixed;
+    top: 10px;
+    left: 10px;
+    width: auto;
+    height: auto;
+    margin: 0;
+    clip: auto;
+    overflow: visible;
+    background-color: white;
+    color: #0654b3;
+    padding: 10px;
+    z-index: 100;
+}
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid #e6a700;
+    outline-offset: 4px;
+}
+
+/* Адаптивність для планшетів */
+
+@media (max-width: 1023px) {
+
+    main {
+        padding: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+/* Адаптивність для телефонів */
+
+@media (max-width: 767px) {
+
+    nav ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #trivia article {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #trivia img {
+        width: 100%;
+        max-width: 300px;
+        height: 200px;
+        margin-right: 0;
+        margin-bottom: 15px;
+    }
+
+    #categories ul {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    button {
+        width: 100%;
+    }
+
+    table {
+        min-width: 600px;
+    }
+}
+
+/* Вимкнення анімацій за потреби */
+
+@media (prefers-reduced-motion: reduce) {
+
+    html {
+        scroll-behavior: auto;
+    }
+
+    * {
+        animation: none !important;
+        transition: none !important;
+    }
+}
