@@ -1,0 +1,135 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #333;
+  background: white;
+}
+
+#featured_container {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding: 16px 5%;
+  background: #28266d;
+}
+#featured_container a {
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  transition: color 0.3s;
+}
+#featured_container a:hover {
+  color: #ffdc75;
+}
+@media (min-width: 768px) {
+  #featured_container {
+    flex-direction: row;
+  }
+  #featured_container a {
+    flex: 1 1 45%;
+  }
+}
+@media (min-width: 1024px) {
+  #featured_container a {
+    flex-basis: 20%;
+  }
+}
+
+.main-container {
+  max-width: 1180px;
+  margin: 30px auto;
+  padding: 0 15px;
+}
+@media (min-width: 576px) {
+  .main-container {
+    padding: 0 20px;
+  }
+}
+.main-container h1 {
+  text-align: center;
+  color: #007da5;
+  font-size: 28px;
+  font-weight: normal;
+  text-decoration: underline;
+  margin: 0 0 30px;
+}
+.main-container .news-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+  align-items: start;
+}
+@media (min-width: 576px) {
+  .main-container .news-grid {
+    gap: 25px;
+  }
+}
+@media (min-width: 768px) {
+  .main-container .news-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+@media (min-width: 1024px) {
+  .main-container .news-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 30px;
+  }
+}
+.main-container .news-grid .news-card {
+  background: #f4f4f4;
+  transition: transform 0.3s, box-shadow 0.3s;
+  animation: appear 0.6s ease;
+}
+.main-container .news-grid .news-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1333333333);
+}
+.main-container .news-grid .news-card img {
+  width: 100%;
+  aspect-ratio: 262/149;
+  -o-object-fit: cover;
+     object-fit: cover;
+  display: block;
+}
+.main-container .news-grid .news-card .date {
+  position: relative;
+  display: table;
+  margin: -12px 15px 0;
+  padding: 6px;
+  background: #777;
+  color: white;
+  font-size: 12px;
+  text-transform: uppercase;
+}
+.main-container .news-grid .news-card h2 {
+  font-size: 18px;
+  color: #007da5;
+  margin: 0;
+  padding: 18px 15px;
+  line-height: 1.2;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}/*# sourceMappingURL=styles.css.map */
