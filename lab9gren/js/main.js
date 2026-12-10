@@ -1,13 +1,13 @@
 
 // Завдання 1
 
-console.log(a); // undefined
+//console.log(a); // undefined
 var a = 10;
 
-console.log(b); // ReferenceError
+//console.log(b); // ReferenceError
 let b = 20;
 
-console.log(c); // ReferenceError
+//console.log(c); // ReferenceError
 const c = 30;
 
 
@@ -20,9 +20,9 @@ function testScope() {
         const z = 15;
     }
 
-    console.log(x); // 5
-    console.log(y); // ReferenceError
-    console.log(z); // ReferenceError
+    //console.log(x); // 5
+    //console.log(y); // ReferenceError
+    //console.log(z); // ReferenceError
 }
 
 testScope();
