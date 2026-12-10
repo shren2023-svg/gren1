@@ -1,7 +1,7 @@
 
-// Завдання 1
+// Завдання 1. Hoisting
 
-console.log("Завдання 1");
+console.log("%cЗавдання №1. Hoisting", "color: blue; font-size: 18px; font-weight: bold;");
 
 console.log(a); // undefined
 var a = 10;
@@ -13,9 +13,9 @@ let b = 20;
 const c = 30;
 
 
-// Завдання 2
+// Завдання 2. Область видимості
 
-console.log("Завдання 2");
+console.log("%cЗавдання №2. Область видимості", "color: blue; font-size: 18px; font-weight: bold;");
 
 function testScope() {
     if (true) {
@@ -24,30 +24,30 @@ function testScope() {
         const z = 15;
     }
 
-    console.log(x); // 5
-    // console.log(y); // ReferenceError
-    // console.log(z); // ReferenceError
+    console.log(x);
+    // console.log(y);
+    // console.log(z);
 }
 
 testScope();
 
 
-// Завдання 3
+// Завдання 3. Приведення типів
 
-console.log("Завдання 3");
+console.log("%cЗавдання №3. Приведення типів", "color: blue; font-size: 18px; font-weight: bold;");
 
-console.log(5 + "5");       // "55"
-console.log("5" - 2);       // 3
-console.log(true + false);  // 1
-console.log(null + 1);      // 1
-console.log(undefined + 1); // NaN
-console.log(0 == false);    // true
-console.log(0 === false);   // false
+console.log(5 + "5");
+console.log("5" - 2);
+console.log(true + false);
+console.log(null + 1);
+console.log(undefined + 1);
+console.log(0 == false);
+console.log(0 === false);
 
 
-// Завдання 4
+// Завдання 4. Робота з об'єктами
 
-console.log("Завдання 4");
+console.log("%cЗавдання №4. Робота з об'єктами", "color: blue; font-size: 18px; font-weight: bold;");
 
 const person = {
     name: "John",
@@ -60,23 +60,23 @@ person.city = "New York";
 console.log(person);
 
 // person = { name: "Alice", age: 25 };
-// TypeError — не можна переприсвоїти const
 
 Object.freeze(person);
 
 person.age = 40;
 
-console.log(person); // Властивості не змінилися
+console.log(person);
 
 
-// Завдання 5
+// Завдання 5. Визначення типів даних
 
-console.log("Завдання 5");
+console.log("%cЗавдання №5. Визначення типів даних", "color: blue; font-size: 18px; font-weight: bold;");
 
 function checkType(value) {
     return typeof value;
 }
 
-console.log(checkType(10));      // number
-console.log(checkType("Hello")); // string
-console.log(checkType(null));    // object
+console.log(checkType(10));
+console.log(checkType("Hello"));
+console.log(checkType(null));
+console.log(checkType(undefined));
